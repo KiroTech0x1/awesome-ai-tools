@@ -50,6 +50,7 @@
 | [HuggingChat](https://huggingface.co/chat) | Open-source chatbot (Llama, Mistral) | Free |
 | [DeepSeek](https://chat.deepseek.com) | Chinese AI, strong at coding & math | Free |
 | [Grok](https://grok.x.ai) | xAI's chatbot with real-time X/Twitter data | Premium |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | Freemium |
 
 ## 🎨 Image Generation
 
