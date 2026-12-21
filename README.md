@@ -251,6 +251,7 @@
 | [Promethean AI](https://prometheanai.com) | AI 3D world building | Enterprise |
 | [Inworld AI](https://inworld.ai) | AI NPCs for games | Free tier |
 | [Rosebud AI](https://rosebud.ai) | AI game creation | Free |
+| [Seele AI](https://www.seeles.ai/) | Build and publish games from text prompts | Freemium |
 | [Leonardo AI](https://leonardo.ai) | AI game textures & assets | Free / $12/mo |
 
 ## 🔓 Open Source Models
