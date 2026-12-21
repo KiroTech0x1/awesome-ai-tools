@@ -207,6 +207,7 @@
 |------|-------------|---------|
 | [Khan Academy Khanmigo](https://khanacademy.org) | AI tutor | Free / $4/mo |
 | [Duolingo Max](https://duolingo.com) | AI language learning | $7/mo |
+| [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) | Source-grounded, permission-gated tutor skill | MIT source; own-material AI calls extra |
 | [Quizlet AI](https://quizlet.com) | AI flashcards & study | Free / $8/mo |
 | [Socratic](https://socratic.org) | Google's AI homework helper | Free |
 | [Photomath](https://photomath.com) | Solve math from camera | Free |
