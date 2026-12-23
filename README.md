@@ -280,6 +280,7 @@
 | [Replicate](https://replicate.com) | Run AI models via API | Free tier |
 | [Together AI](https://together.ai) | Open model hosting | $5 credit |
 | [Cohere](https://cohere.com) | NLP & embeddings | ✅ Free tier |
+| [MixAI](https://imixai.xyz) | API for GPT, Claude and Gemini | Paid |
 | [OpenRouter](https://openrouter.ai) | Access all models, one key | ✅ Free models |
 | [Deepgram](https://deepgram.com) | Speech-to-text API | ✅ Free tier |
 
